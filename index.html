@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard con Paneles y Letreros</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>📊 Mi Dashboard Interactivo</h1>
+        <p>Paneles con imágenes y letreros animados</p>
+    </header>
+
+    <!-- CONTENEDOR PRINCIPAL DE PANELES -->
+    <main class="dashboard">
+        
+        <!-- PANEL 1: IMAGEN + TEXTO ESTÁTICO -->
+        <div class="panel">
+            <div class="panel-header">
+                <h2>🌄 Galería</h2>
+            </div>
+            <div class="panel-content">
+                <img src="https://picsum.photos/300/200?random=1" alt="Imagen aleatoria">
+                <p class="descripcion">Imagen destacada del día</p>
+            </div>
+        </div>
+
+        <!-- PANEL 2: LETRERO ANIMADO (PROPAGANDA) -->
+        <div class="panel panel-letrero">
+            <div class="panel-header">
+                <h2>📢 Letrero Animado</h2>
+            </div>
+            <div class="panel-content letrero-container">
+                <div class="letrero">
+                    <span>🔥 OFERTA ESPECIAL - 50% DESCUENTO - SOLO HOY - NO LO PIERDAS 🔥</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- PANEL 3: MÚLTIPLES IMÁGENES -->
+        <div class="panel">
+            <div class="panel-header">
+                <h2>🖼️ Mini Galería</h2>
+            </div>
+            <div class="panel-content grid-imagenes">
+                <img src="https://picsum.photos/150/150?random=2" alt="Img 1">
+                <img src="https://picsum.photos/150/150?random=3" alt="Img 2">
+                <img src="https://picsum.photos/150/150?random=4" alt="Img 3">
+                <img src="https://picsum.photos/150/150?random=5" alt="Img 4">
+            </div>
+        </div>
+
+        <!-- PANEL 4: LETRERO CON IMAGEN DE FONDO -->
+        <div class="panel panel-letrero-fondo">
+            <div class="panel-header">
+                <h2>🎬 Promo Especial</h2>
+            </div>
+            <div class="panel-content letrero-container">
+                <div class="letrero letrero-doble">
+                    <span>🚀 LANZAMIENTO - NUEVO PRODUCTO - REVOLUCIONARIO - COMPRA AHORA 🚀</span>
+                </div>
+                <div class="letrero letrero-doble" style="animation-duration: 15s;">
+                    <span>⚡ ENVÍO GRATIS - PAGO SEGURO - GARANTÍA DE POR VIDA ⚡</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- PANEL 5: ESTADÍSTICAS CON LETRERO -->
+        <div class="panel">
+            <div class="panel-header">
+                <h2>📈 Estadísticas</h2>
+            </div>
+            <div class="panel-content stats">
+                <div class="stat-item">
+                    <span class="numero">1,234</span>
+                    <span class="etiqueta">Visitas</span>
+                </div>
+                <div class="stat-item">
+                    <span class="numero">567</span>
+                    <span class="etiqueta">Usuarios</span>
+                </div>
+                <div class="stat-item">
+                    <span class="numero">89%</span>
+                    <span class="etiqueta">Retención</span>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>Dashboard creado con 💙 HTML + CSS</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

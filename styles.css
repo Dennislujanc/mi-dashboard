@@ -1,0 +1,218 @@
+/* ===== RESET Y CONFIGURACIÓN GENERAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* ===== ENCABEZADO ===== */
+header {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* ===== DASHBOARD (GRID DE PANELES) ===== */
+.dashboard {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 25px;
+}
+
+/* ===== PANELES (CARDS) ===== */
+.panel {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.panel:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+.panel-header {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    padding: 15px 20px;
+    color: white;
+}
+
+.panel-header h2 {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.panel-content {
+    padding: 20px;
+    min-height: 200px;
+}
+
+/* ===== PANEL: IMAGEN ===== */
+.panel-content img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.descripcion {
+    margin-top: 10px;
+    color: #666;
+    text-align: center;
+    font-style: italic;
+}
+
+/* ===== PANEL: LETRERO ANIMADO ===== */
+.panel-letrero {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+}
+
+.panel-letrero .panel-header {
+    background: linear-gradient(135deg, #f7971e, #ffd200);
+    color: #1a1a2e;
+}
+
+.letrero-container {
+    overflow: hidden;
+    background: #0f0f1a;
+    border-radius: 10px;
+    padding: 20px 0;
+    position: relative;
+}
+
+/* === LETRERO PRINCIPAL (ANIMACIÓN) === */
+.letrero {
+    white-space: nowrap;
+    overflow: hidden;
+    position: relative;
+}
+
+.letrero span {
+    display: inline-block;
+    padding-left: 100%;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ffd700;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+    animation: mover-letrero 12s linear infinite;
+}
+
+/* === ANIMACIÓN CLAVE === */
+@keyframes mover-letrero {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+/* === LETRERO DOBLE (para dos textos) === */
+.letrero-doble span {
+    font-size: 1.2rem;
+    color: #00d4ff;
+    text-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+    animation-duration: 10s;
+}
+
+.letrero-doble:last-child span {
+    color: #ff6b6b;
+    text-shadow: 0 0 20px rgba(255, 107, 107, 0.3);
+}
+
+.panel-letrero-fondo {
+    background: linear-gradient(135deg, #2d1b69, #11998e);
+}
+
+.panel-letrero-fondo .panel-header {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* ===== PANEL: GRID DE IMÁGENES ===== */
+.grid-imagenes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.grid-imagenes img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.grid-imagenes img:hover {
+    transform: scale(1.05);
+}
+
+/* ===== PANEL: ESTADÍSTICAS ===== */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 150px;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-item .numero {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #764ba2;
+}
+
+.stat-item .etiqueta {
+    font-size: 0.9rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+    text-align: center;
+    color: white;
+    margin-top: 40px;
+    opacity: 0.8;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+    
+    .letrero span {
+        font-size: 1.2rem;
+    }
+    
+    .stat-item .numero {
+        font-size: 1.8rem;
+    }
+}
